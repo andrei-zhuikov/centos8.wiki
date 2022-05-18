@@ -1,0 +1,28 @@
+TYPE="Ethernet"
+PROXY_METHOD="none"
+BROWSER_ONLY="no"
+
+#CHANGED TO STATIC IP
+BOOTPROTO=none
+IPADDR=192.168.30.250
+PREFIX=24
+GATEWAY=192.168.30.2
+DNS1=192.168.30.2
+DNS2=8.8.8.8
+DNS3=8.8.4.4
+#END
+
+DEFROUTE="yes"
+IPV4_FAILURE_FATAL="no"
+
+#If you would like to disable IPv6, change to "no".
+IPV6INIT="yes"
+
+IPV6_AUTOCONF="yes"
+IPV6_DEFROUTE="yes"
+IPV6_FAILURE_FATAL="no"
+IPV6_ADDR_GEN_MODE="stable-privacy"
+NAME="ens33"
+UUID="e61f7ad6-9598-4ecf-a99f-6e49eb4b7ef8"
+DEVICE="ens33"
+ONBOOT="yes"
